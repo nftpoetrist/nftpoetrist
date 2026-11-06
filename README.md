@@ -1,19 +1,31 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" alt="nftpoetrist: open-source contributor and onchain builder" width="100%">
+  <img src="assets/banner.svg?v=4" alt="nftpoetrist: open-source contributor and onchain builder" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3Anftpoetrist"><img src="https://img.shields.io/badge/Hermes_Agent-36_commits_on_main-B57BFF?style=flat-square&labelColor=0E0518" alt="Hermes Agent: 36 commits on main"></a>
-  <a href="https://github.com/FhenixProtocol/cofhesdk/pulls?q=is%3Apr+author%3Anftpoetrist"><img src="https://img.shields.io/badge/Fhenix_CoFHE_SDK-4_merged-B57BFF?style=flat-square&labelColor=0E0518" alt="Fhenix CoFHE SDK: 4 merged"></a>
-  <a href="https://github.com/0xMiden/miden-vm/issues?q=author%3Anftpoetrist"><img src="https://img.shields.io/badge/Miden_VM-2_bug_reports-B57BFF?style=flat-square&labelColor=0E0518" alt="Miden VM: 2 bug reports"></a>
-  <a href="https://github.com/nftpoetrist/pikamd"><img src="https://img.shields.io/badge/Building-PikaMd-6BD66B?style=flat-square&labelColor=0E0518" alt="Building PikaMd"></a>
+  <a href="https://github.com/FhenixProtocol/cofhesdk/pulls?q=is%3Apr+author%3Anftpoetrist"><img src="https://img.shields.io/badge/Fhenix_CoFHE_SDK-10_merged-B57BFF?style=flat-square&labelColor=0E0518" alt="Fhenix CoFHE SDK: 10 merged"></a>
+  <a href="https://github.com/ProjectOpenSea/seaport-js/pulls?q=is%3Apr+author%3Anftpoetrist"><img src="https://img.shields.io/badge/OpenSea_Seaport.js-3_fixes_in_v4.5.0-B57BFF?style=flat-square&labelColor=0E0518" alt="OpenSea Seaport.js: 3 fixes shipped in v4.5.0"></a>
+  <a href="https://squeaksy.xyz"><img src="https://img.shields.io/badge/Building-Squeaksy-6BD66B?style=flat-square&labelColor=0E0518" alt="Building Squeaksy"></a>
 </p>
 
-I read large codebases end to end, track down the bugs that hide between their parts (state leaking across profiles, races, unbounded waits, corrupted handles) and send small, focused fixes upstream. Nearly every fix ships with a regression test. On my own time I build onchain apps for AI agents and stablecoin payments.
+I read large codebases end to end, track down the bugs that hide between their parts (state leaking across profiles, races, unbounded waits, corrupted handles) and send small, focused fixes upstream. Nearly every fix ships with a regression test. On my own time I build games and onchain apps; right now that is Squeaksy, a pixel idle game for the Squeekchain community.
 
 <p align="center">
-  <img src="assets/impact.svg?v=3" alt="40 commits on upstream main branches, 188 pull requests opened, 3 upstream projects, 4 onchain apps built" width="100%">
+  <img src="assets/impact.svg?v=4" alt="49 fixes on upstream main branches, 194 pull requests opened, 3 upstream projects, 5 apps shipped" width="100%">
 </p>
+
+## Now building: Squeaksy
+
+<p align="center">
+  <a href="https://squeaksy.xyz"><img src="assets/squeaksy.png?v=1" alt="Squeaksy: Infernoksy runs the golden wheel while the chained block clouds fill with fire" width="100%"></a>
+</p>
+
+A cozy pixel idle game for the [Squeekchain](https://squeekchain.com) community. Your hamster runs the wheel, every lap fills a block in the chained clouds and every block pays stars; spend them on limited hamsters and Pixsy buddies that earn more per block. A second cloud is filled by the real Squeekchain hamster on Sepolia: when its blocks settle onchain, lightning strikes on every open screen and every hamster running at that moment collects a Block Bounty. Each hamster has its own 2 hours of energy a day, and every rule that pays (rates, limits, supply, bounties) is enforced in Postgres, not in the browser. The pixel art is drawn and the thunder synthesized in code.
+
+<p><a href="https://squeaksy.xyz"><b>Play</b></a> · <a href="https://github.com/nftpoetrist/squeaksy"><b>Code</b></a> · TypeScript, Canvas, Supabase, Sepolia</p>
+
+<p align="center"><img src="assets/divider.svg?v=3" alt="" width="100%"></p>
 
 ## Open-source contributions
 
@@ -74,17 +86,27 @@ The open-source agent framework from Nous Research. Since February 2026 I've ope
 
 ### [CoFHE SDK](https://github.com/FhenixProtocol/cofhesdk) · Fhenix
 
-Tooling for fully homomorphic encryption (FHE) on EVM chains. **10 pull requests, 4 merged**, the rest under review. Most of the work makes the local mocks behave exactly like the real network, so tests catch what production would.
+Tooling for fully homomorphic encryption (FHE) on EVM chains. **12 pull requests, 10 merged**, the other two under review. Most of the work makes the local mocks behave exactly like the real network, so tests catch what production would.
 
+- [#430](https://github.com/FhenixProtocol/cofhesdk/pull/430) MockTaskManager emits the TaskManager's events
+- [#437](https://github.com/FhenixProtocol/cofhesdk/pull/437) Mock decrypts fail with the threshold network's error codes
 - [#413](https://github.com/FhenixProtocol/cofhesdk/pull/413) Mock contracts reject an inverted security-zone range, like the TaskManager
 - [#414](https://github.com/FhenixProtocol/cofhesdk/pull/414) Mock contracts match the TaskManager's batch decrypt-result functions
+- [#417](https://github.com/FhenixProtocol/cofhesdk/pull/417) ACP expiration counted from the latest block, as the ACL does
+- [#439](https://github.com/FhenixProtocol/cofhesdk/pull/439) Hardhat 3 plugin builds the mock contracts with the project
+- [#438](https://github.com/FhenixProtocol/cofhesdk/pull/438) `cofhe.mocks.deployMocks()` falls back to the CoFHE config
 - [#415](https://github.com/FhenixProtocol/cofhesdk/pull/415) React hooks keep their `enabled` gate when `queryOptions.enabled` is set
-- [#416](https://github.com/FhenixProtocol/cofhesdk/pull/416) React README encryption examples updated to the current API
-- In review: [MockTaskManager emits the TaskManager's events](https://github.com/FhenixProtocol/cofhesdk/pull/430), [mock decrypts fail with the threshold network's error codes](https://github.com/FhenixProtocol/cofhesdk/pull/437), [`defaultACPExpiration` applied to client-created ACPs](https://github.com/FhenixProtocol/cofhesdk/pull/417), [Hardhat 3 plugin builds the mock contracts](https://github.com/FhenixProtocol/cofhesdk/pull/439)
+- [#416](https://github.com/FhenixProtocol/cofhesdk/pull/416) and [#436](https://github.com/FhenixProtocol/cofhesdk/pull/436) Docs: React encryption examples on the current API, the submit 404 retry described as the SDK runs it
+- In review: [Next.js 16 apps build with webpack until Turbopack can build the TFHE worker](https://github.com/FhenixProtocol/cofhesdk/pull/470), [Quick Start config created with `createCofheConfig`](https://github.com/FhenixProtocol/cofhesdk/pull/472)
 
-### [Miden VM](https://github.com/0xMiden/miden-vm) · 0xMiden
+### [Seaport.js](https://github.com/ProjectOpenSea/seaport-js) · OpenSea
 
-A STARK-based zero-knowledge virtual machine in Rust. Reported two panics in `build_trace` on malformed execution witnesses: [#4042](https://github.com/0xMiden/miden-vm/issues/4042) (inconsistent AEAD stream replay lane) and [#4044](https://github.com/0xMiden/miden-vm/issues/4044) (empty or too-short replayed Merkle path).
+The TypeScript library for Seaport, the marketplace protocol behind OpenSea. **4 pull requests; 3 fixes shipped in [v4.5.0](https://github.com/ProjectOpenSea/seaport-js/releases/tag/v4.5.0).** The maintainer reproduced each bug, stacked the three pull requests with my commits unchanged into [#1058](https://github.com/ProjectOpenSea/seaport-js/pull/1058), and [the commit on `main`](https://github.com/ProjectOpenSea/seaport-js/commit/c6f8d62f67) credits me as co-author.
+
+- [#1056](https://github.com/ProjectOpenSea/seaport-js/pull/1056) Count a single-token ERC721 approval, not only approval for all: listings made with `exactApproval` were rejected although Seaport fills them onchain
+- [#1053](https://github.com/ProjectOpenSea/seaport-js/pull/1053) Keep a contract wallet's 65-byte signature instead of compacting it, so Safe and other ERC-1271 wallets can fill their orders (fixes [#1052](https://github.com/ProjectOpenSea/seaport-js/issues/1052))
+- [#1054](https://github.com/ProjectOpenSea/seaport-js/pull/1054) Reject a zero `unitsToFill` instead of filling the whole order
+- In review: [reject a bulk order signature Seaport cannot read as one](https://github.com/ProjectOpenSea/seaport-js/pull/1061)
 
 <p align="center"><img src="assets/divider.svg?v=3" alt="" width="100%"></p>
 
@@ -145,4 +167,4 @@ A STARK-based zero-knowledge virtual machine in Rust. Reported two panics in `bu
 - **Prove it.** A fix comes with the test that fails without it.
 - **Small, reviewable pull requests**, one concern each, with a clear write-up of the cause.
 
-<p align="center"><sub>Numbers counted from GitHub in October 2026. Pixel art is drawn in code.</sub></p>
+<p align="center"><sub>Numbers counted from GitHub in November 2026. Pixel art is drawn in code.</sub></p>
