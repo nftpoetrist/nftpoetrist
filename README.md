@@ -42,6 +42,60 @@ The open-source agent framework from Nous Research. Since February 2026 I've ope
 | **Desktop app reliability** | Put time bounds on every `getConnection()` / `resolveGatewayWsUrl()` wait in the Electron app ([boot path](https://github.com/NousResearch/hermes-agent/commit/31f3de1f06), [every remaining route](https://github.com/NousResearch/hermes-agent/commit/d81b801fb4), [fallback](https://github.com/NousResearch/hermes-agent/commit/fbe51fa734)) and [claim-guarded backend start-up](https://github.com/NousResearch/hermes-agent/commit/1e73281614). |
 | **Runtime safety** | [Reap idle remote code-execution kernels and cap them per session](https://github.com/NousResearch/hermes-agent/commit/d4126c6f49), [write profile archives atomically](https://github.com/NousResearch/hermes-agent/commit/4d4cffd118), [stop a notice from mutating a persisted tool row](https://github.com/NousResearch/hermes-agent/commit/511633be90), [end zombie Slack Socket Mode connections](https://github.com/NousResearch/hermes-agent/commit/6c1322b9), [prevent a CLI start-up crash](https://github.com/NousResearch/hermes-agent/commit/429b8ece). |
 
+<details>
+<summary><b>Commits on Hermes Agent <code>main</code></b></summary>
+
+| Date | Commit | Change |
+|---|---|---|
+| 2026-12-01 | [`ef87951`](https://github.com/NousResearch/hermes-agent/commit/ef87951076) | feat(plugin-catalog): add offline-dict (look words up in local dictd and StarDict dictionaries, no network) |
+| 2026-12-01 | [`9379a82`](https://github.com/NousResearch/hermes-agent/commit/9379a82cfb) | feat(plugin-catalog): add offline-info (search and read the GNU Info manuals on this machine, no network) |
+| 2026-11-28 | [`b2b07aa`](https://github.com/NousResearch/hermes-agent/commit/b2b07aa6b6) | feat(plugin-catalog): add org-files (search Org mode files and see their agenda, read-only) |
+| 2026-11-28 | [`e30bd26`](https://github.com/NousResearch/hermes-agent/commit/e30bd26b3a) | feat(plugin-catalog): add offline-mail (search and read local mbox and Maildir archives, read-only) |
+| 2026-11-25 | [`f61c0d5`](https://github.com/NousResearch/hermes-agent/commit/f61c0d54ee) | feat(plugin-catalog): add calibre-library (search calibre e-book libraries, read EPUB and TXT, read-only) |
+| 2026-11-25 | [`319c131`](https://github.com/NousResearch/hermes-agent/commit/319c131998) | feat(plugin-catalog): add offline-docsets (search and read local Dash/Zeal docsets, no network) |
+| 2026-11-23 | [`a5d0c5d`](https://github.com/NousResearch/hermes-agent/commit/a5d0c5d16a) | plugin-catalog: add offline-zim (search and read local ZIM libraries) |
+| 2026-11-23 | [`c9574ad`](https://github.com/NousResearch/hermes-agent/commit/c9574ad852) | plugin-catalog: bump utcp-bridge to 0.2.0 (sse and streamable_http tools) |
+| 2026-11-21 | [`556c518`](https://github.com/NousResearch/hermes-agent/commit/556c5181d7) | feat(plugin-catalog): add utcp-bridge |
+| 2026-09-10 | [`17b2768`](https://github.com/NousResearch/hermes-agent/commit/17b2768b86) | fix(state): quarantine a corrupt/replaced handle out of rebuild_fts() too |
+| 2026-09-09 | [`511633b`](https://github.com/NousResearch/hermes-agent/commit/511633be90) | fix(agent): stop the run-budget wrap-up notice from mutating a persisted tool row |
+| 2026-09-09 | [`9e0dc43`](https://github.com/NousResearch/hermes-agent/commit/9e0dc4319a) | fix(state): guard vacuum() and optimize_fts() against quarantined SessionDB handles |
+| 2026-09-07 | [`3d59486`](https://github.com/NousResearch/hermes-agent/commit/3d59486a86) | fix(gateway): fold route + authenticated principal into idempotency key |
+| 2026-09-06 | [`29b3907`](https://github.com/NousResearch/hermes-agent/commit/29b3907408) | fix(skills-guard): scope the docstring exemption to python_os_environ |
+| 2026-09-06 | [`5725efa`](https://github.com/NousResearch/hermes-agent/commit/5725efaf09) | fix(gateway): scope resolve_proxy_url()'s platform_env_var read by multiplex profile |
+| 2026-09-05 | [`2b7eb97`](https://github.com/NousResearch/hermes-agent/commit/2b7eb97fbf) | fix(gateway): scope the OpenAI-compat Idempotency-Key cache by profile |
+| 2026-09-02 | [`c79df9c`](https://github.com/NousResearch/hermes-agent/commit/c79df9c4d9) | fix(state): stop the housekeeping FTS retry from running on a quarantined SessionDB |
+| 2026-09-02 | [`79732c6`](https://github.com/NousResearch/hermes-agent/commit/79732c6452) | fix(a2a): scope multiplex secondary-profile construction, not shared env |
+| 2026-09-02 | [`504dd1f`](https://github.com/NousResearch/hermes-agent/commit/504dd1f24f) | fix(raft): scope RAFT_PROFILE resolution to the active multiplex profile |
+| 2026-09-01 | [`8099745`](https://github.com/NousResearch/hermes-agent/commit/8099745a4e) | fix(sms): scope TWILIO_PHONE_NUMBER per profile |
+| 2026-09-01 | [`07ee457`](https://github.com/NousResearch/hermes-agent/commit/07ee457a21) | fix(wecom): scope WECOM_BOT_ID reads to the active profile under multiplexing |
+| 2026-09-01 | [`56d869d`](https://github.com/NousResearch/hermes-agent/commit/56d869d2d9) | fix(mattermost): scope url/reply_mode/require_mention/free_response_channels/allowed_channels to the active profile under multiplexing |
+| 2026-09-01 | [`c36def6`](https://github.com/NousResearch/hermes-agent/commit/c36def6aea) | fix(photon): scope project_id/node_bin/require_mention/reactions/sidecar config to the active profile under multiplexing |
+| 2026-09-01 | [`327e904`](https://github.com/NousResearch/hermes-agent/commit/327e9043e9) | fix(ntfy): scope server/topic/publish_topic reads to the active profile under multiplexing |
+| 2026-09-01 | [`05aa749`](https://github.com/NousResearch/hermes-agent/commit/05aa749977) | fix(irc): scope server/port/nickname/channel/use_tls reads to the active profile under multiplexing |
+| 2026-08-30 | [`0610291`](https://github.com/NousResearch/hermes-agent/commit/0610291b5a) | fix(prompt): sync DEFAULT_SOUL_MD with the #95681 identity rewrite |
+| 2026-08-30 | [`d6a6d87`](https://github.com/NousResearch/hermes-agent/commit/d6a6d87c4a) | fix(tools): restore setup_mcp's never-hand-edit instruction |
+| 2026-08-30 | [`bc81d0a`](https://github.com/NousResearch/hermes-agent/commit/bc81d0a665) | docs: sync stale /background references with the /bg + /btw split |
+| 2026-08-30 | [`8142494`](https://github.com/NousResearch/hermes-agent/commit/8142494401) | fix(tui): render nested todo subtasks via the parent field |
+| 2026-08-29 | [`c7429f6`](https://github.com/NousResearch/hermes-agent/commit/c7429f60ca) | fix(state): close the SessionDB lock gate's blind spot on its own mixin files |
+| 2026-08-29 | [`4d4cffd`](https://github.com/NousResearch/hermes-agent/commit/4d4cffd118) | fix(profiles): make_targz writes to a temp file and renames, not the destination directly |
+| 2026-08-28 | [`d4126c6`](https://github.com/NousResearch/hermes-agent/commit/d4126c6f49) | fix(code-execution): reap idle and cap remote session kernels |
+| 2026-08-27 | [`d6ace97`](https://github.com/NousResearch/hermes-agent/commit/d6ace971d4) | docs(computer-use): remove the deleted typed browser-page route |
+| 2026-08-26 | [`08b4875`](https://github.com/NousResearch/hermes-agent/commit/08b4875f4a) | fix(deadline): remove the dead second SuspectableBackend class shadowing the Phase 3a Protocol |
+| 2026-08-26 | [`1e73281`](https://github.com/NousResearch/hermes-agent/commit/1e73281614) | fix(desktop): claim-guard every remaining ensureRegistryBackend()/ensureBackend() call in Electron main |
+| 2026-08-26 | [`fbe51fa`](https://github.com/NousResearch/hermes-agent/commit/fbe51fa734) | fix(desktop): bound the onActiveConnectionInvalidated fallback getConnection() call |
+| 2026-08-26 | [`d81b801`](https://github.com/NousResearch/hermes-agent/commit/d81b801fb4) | fix(desktop): bound getConnection()/resolveGatewayWsUrl() on every remaining route |
+| 2026-08-25 | [`31f3de1`](https://github.com/NousResearch/hermes-agent/commit/31f3de1f06) | fix(desktop): bound getConnection() on the boot and soft-switch paths (#93454) |
+| 2026-05-14 | [`4b6d35b`](https://github.com/NousResearch/hermes-agent/commit/4b6d35bed2) | fix(telegram): escape send_slash_confirm preview with format_message |
+| 2026-05-05 | [`429b8ec`](https://github.com/NousResearch/hermes-agent/commit/429b8eceb4) | fix(cli): guard c-S-c key binding with try/except to prevent startup crash (#19895) |
+| 2026-05-04 | [`808fee1`](https://github.com/NousResearch/hermes-agent/commit/808fee151d) | fix(auxiliary): propagate explicit_api_key to _try_anthropic() |
+| 2026-05-03 | [`9faaa29`](https://github.com/NousResearch/hermes-agent/commit/9faaa292b4) | fix(delegate): inherit parent fallback_chain in _build_child_agent |
+| 2026-05-03 | [`e89376d`](https://github.com/NousResearch/hermes-agent/commit/e89376d66f) | fix(setup): add missing SLACK_HOME_CHANNEL prompt to _setup_slack() |
+| 2026-05-03 | [`6c1322b`](https://github.com/NousResearch/hermes-agent/commit/6c1322b997) | fix(slack): close previous handler in connect() to prevent zombie Socket Mode connections |
+| 2026-04-25 | [`4e2b20b`](https://github.com/NousResearch/hermes-agent/commit/4e2b20b705) | fix(cli): sync use_gateway in _reconfigure_provider for tts, browser, and web |
+| 2026-04-25 | [`e2211b2`](https://github.com/NousResearch/hermes-agent/commit/e2211b2683) | fix(compressor): reset _summary_failure_cooldown_until in on_session_reset() |
+
+</details>
+
 ### [Miden web SDK](https://github.com/0xMiden/web-sdk) · Miden
 
 The SDK that browser and Node.js apps use to talk to the Miden network: the web client, React hooks, an IndexedDB store and wallet adapters. **33 pull requests, 27 merged; 28 of my commits are on `main`**, plus [one fix in the Miden VM](https://github.com/0xMiden/miden-vm/pull/4159).
