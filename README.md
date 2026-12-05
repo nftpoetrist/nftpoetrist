@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NousResearch/hermes-agent/commits/main/?author=nftpoetrist"><img src="https://img.shields.io/badge/Hermes_Agent-46_commits_on_main-B57BFF?style=flat-square&labelColor=0E0518" alt="Hermes Agent: 46 commits on main"></a>
+  <a href="https://github.com/NousResearch/hermes-agent/graphs/contributors?all=1"><img src="https://img.shields.io/badge/Hermes_Agent-53_commits_on_main-B57BFF?style=flat-square&labelColor=0E0518" alt="Hermes Agent: 53 commits on main"></a>
   <a href="https://github.com/0xMiden/web-sdk/commits/main/?author=nftpoetrist"><img src="https://img.shields.io/badge/Miden-29_commits_merged-B57BFF?style=flat-square&labelColor=0E0518" alt="Miden: 29 commits merged"></a>
   <a href="https://github.com/FhenixProtocol/cofhesdk/pulls?q=is%3Apr+author%3Anftpoetrist"><img src="https://img.shields.io/badge/Fhenix_CoFHE_SDK-10_merged-B57BFF?style=flat-square&labelColor=0E0518" alt="Fhenix CoFHE SDK: 10 merged"></a>
   <a href="https://github.com/ProjectOpenSea/seaport-js/pulls?q=is%3Apr+author%3Anftpoetrist"><img src="https://img.shields.io/badge/OpenSea_Seaport.js-6_fixes_shipped-B57BFF?style=flat-square&labelColor=0E0518" alt="OpenSea Seaport.js: 6 fixes shipped"></a>
@@ -13,7 +13,7 @@
 I read large codebases end to end, track down the bugs that hide between their parts (state leaking across profiles, races, unbounded waits, corrupted handles) and send small, focused fixes upstream. Nearly every fix ships with a regression test. On my own time I build onchain apps for AI agents; right now that is PikaMd, a public library of Markdown guidelines that any AI agent can read.
 
 <p align="center">
-  <img src="assets/impact.svg?v=5" alt="91 changes landed upstream, 252 pull requests opened, 4 upstream projects, 4 apps shipped" width="100%">
+  <img src="assets/impact.svg?v=6" alt="98 changes landed upstream, 252 pull requests opened, 4 upstream projects, 4 apps shipped" width="100%">
 </p>
 
 ## Now building: PikaMd
@@ -32,7 +32,7 @@ A public, non-profit library of Markdown guidelines for AI coding agents: `CLAUD
 
 ### [Hermes Agent](https://github.com/NousResearch/hermes-agent) · NousResearch
 
-The open-source agent framework from Nous Research. Since February 2026 I've opened **190 pull requests**; **46 of my commits are on `main` under my name**, from 15 pull requests merged directly and from the maintainers' salvage pull requests, which cherry-pick contributors' commits with authorship kept. Two more gateway fixes landed with `Co-authored-by` credit.
+The open-source agent framework from Nous Research. Since February 2026 I've opened **190 pull requests**; **53 of my commits are on `main` under my name** ([contributors graph](https://github.com/NousResearch/hermes-agent/graphs/contributors?all=1)), from 15 pull requests merged directly and from the maintainers' salvage pull requests, which cherry-pick contributors' commits with authorship kept. Two more gateway fixes landed with `Co-authored-by` credit.
 
 | Area | What I fixed |
 |---|---|
@@ -43,7 +43,7 @@ The open-source agent framework from Nous Research. Since February 2026 I've ope
 | **Runtime safety** | [Reap idle remote code-execution kernels and cap them per session](https://github.com/NousResearch/hermes-agent/commit/d4126c6f49), [write profile archives atomically](https://github.com/NousResearch/hermes-agent/commit/4d4cffd118), [stop a notice from mutating a persisted tool row](https://github.com/NousResearch/hermes-agent/commit/511633be90), [end zombie Slack Socket Mode connections](https://github.com/NousResearch/hermes-agent/commit/6c1322b9), [prevent a CLI start-up crash](https://github.com/NousResearch/hermes-agent/commit/429b8ece). |
 
 <details>
-<summary><b>All 46 commits on Hermes Agent <code>main</code></b></summary>
+<summary><b>Commits on Hermes Agent <code>main</code></b></summary>
 
 | Date | Commit | Change |
 |---|---|---|
