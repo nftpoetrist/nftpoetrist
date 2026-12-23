@@ -3,11 +3,9 @@
     uv run --with fonttools --with brotli design/make.py path/to/instrument-sans-latin.woff2
 
 The text is turned into outlines, because GitHub shows pictures without loading fonts.
-The font is Instrument Sans (SIL OFL 1.1). changes.tsv lists changes that landed upstream; each
-one is a word of the poem in the banner.
+The font is Instrument Sans (SIL OFL 1.1).
 """
 import base64
-import csv
 import re
 import sys
 from pathlib import Path
@@ -20,10 +18,8 @@ from fontTools.varLib.instancer import instantiateVariableFont
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / "assets"
 THEMES = {
-    "dark": dict(top="#15112a", bottom="#0b0915", line="#2b2547", text="#f5f3ff", muted="#a39dc0", accent="#a993ff", blue="#58acff", glow="#7a5cff", glow_at=0.26, tile="#1b1634",
-                 words={"Hermes Agent": "#a993ff", "Miden": "#7f6bd8", "Fhenix": "#5f53a8", "OpenSea": "#5f53a8", "Nado": "#5f53a8"}),
-    "light": dict(top="#ffffff", bottom="#f6f3ff", line="#dfd9f2", text="#17132a", muted="#625b80", accent="#6a3df0", blue="#0f6fd6", glow="#8d6bff", glow_at=0.16, tile="#efeafd",
-                  words={"Hermes Agent": "#6a3df0", "Miden": "#9c82ee", "Fhenix": "#c0b0f2", "OpenSea": "#c0b0f2", "Nado": "#c0b0f2"}),
+    "dark": dict(top="#15112a", bottom="#0b0915", line="#2b2547", text="#f5f3ff", muted="#a39dc0", accent="#a993ff", blue="#58acff", glow="#7a5cff", glow_at=0.26, tile="#1b1634"),
+    "light": dict(top="#ffffff", bottom="#f6f3ff", line="#dfd9f2", text="#17132a", muted="#625b80", accent="#6a3df0", blue="#0f6fd6", glow="#8d6bff", glow_at=0.16, tile="#efeafd"),
 }
 fonts = {}
 
@@ -73,24 +69,6 @@ def card(name, w, h, title, draw, glow=(0.85, 0.0, 0.75), side=None):
 
 # Commits as GitHub's contributors graph shows them for all time, 23 December 2026.
 COMMITS = {"Hermes Agent": 61, "Miden": 39, "Fhenix": 10, "Nado": 8, "OpenSea": 6}
-changes = list(csv.reader((HERE / "changes.tsv").open(), delimiter="\t", quoting=csv.QUOTE_NONE))
-
-
-def banner(c):
-    yield text("nftpoetrist", 72, 92, 30, c["accent"], 600)
-    yield text("Writing poems", 68, 198, 92, c["text"], 600, -0.035)
-    yield text("in code.", 68, 294, 92, c["text"], 600, -0.035)
-    yield text("Open-source contributor and onchain builder", 72, 350, 28, c["muted"], 500)
-    # the poem: a stanza for each project, a word for each change, as long as its title
-    x, y, left, right, previous = 800, 57, 800, 1208, changes[0][0]
-    for project, _, title in changes:
-        w = round(10 + min(len(title), 100) * 0.33, 1)
-        if project != previous and project in ("Miden", "Fhenix"):
-            x, y = left, y + 31
-        elif x + w > right:
-            x, y = left, y + 19.5
-        yield f'<rect x="{x:.1f}" y="{y}" width="{w}" height="8" rx="4" fill="{c["words"][project]}"/>'
-        x, previous = x + w + 8, project
 
 
 def hermes(c):
@@ -125,7 +103,6 @@ def project(name, logo, lines, stack, accent):
 
 
 OUT.mkdir(exist_ok=True)
-card("banner", 1280, 400, "nftpoetrist. Writing poems in code. Open-source contributor and onchain builder", banner)
 card("hermes", 1280, 424, f"Nous Research, Hermes Agent: {COMMITS['Hermes Agent']} commits, 16 plugins in the official catalog, top 100 contributor by commits", hermes, (0.9, 0.0, 0.7))
 for file, name, about, side in (("miden", "Miden", "Web SDK, wallet and virtual machine", "left"), ("fhenix", "Fhenix", "Encrypted computing on EVM chains", "right"),
                                 ("nado", "Nado", "TypeScript SDK of the exchange", "left"), ("opensea", "OpenSea", "Seaport.js, the marketplace library", "right")):
