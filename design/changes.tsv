@@ -1,0 +1,121 @@
+Hermes Agent	2026-04-25	fix(cli): sync use_gateway in _reconfigure_provider for tts, browser, and web
+Hermes Agent	2026-04-25	fix(compressor): reset _summary_failure_cooldown_until in on_session_reset()
+Hermes Agent	2026-05-03	fix(delegate): inherit parent fallback_chain in _build_child_agent
+Hermes Agent	2026-05-03	fix(setup): add missing SLACK_HOME_CHANNEL prompt to _setup_slack()
+Hermes Agent	2026-05-03	fix(slack): close previous handler in connect() to prevent zombie Socket Mode connections
+Hermes Agent	2026-05-04	fix(auxiliary): propagate explicit_api_key to _try_anthropic()
+Hermes Agent	2026-05-05	fix(cli): guard c-S-c key binding with try/except to prevent startup crash (#19895)
+Hermes Agent	2026-05-14	fix(telegram): escape send_slash_confirm preview with format_message
+Hermes Agent	2026-08-25	fix(desktop): bound getConnection() on the boot and soft-switch paths (#93454)
+Hermes Agent	2026-08-26	fix(deadline): remove the dead second SuspectableBackend class shadowing the Phase 3a Protocol
+Hermes Agent	2026-08-26	fix(desktop): bound getConnection()/resolveGatewayWsUrl() on every remaining route
+Hermes Agent	2026-08-26	fix(desktop): bound the onActiveConnectionInvalidated fallback getConnection() call
+Hermes Agent	2026-08-26	fix(desktop): claim-guard every remaining ensureRegistryBackend()/ensureBackend() call in Electron main
+Hermes Agent	2026-08-27	docs(computer-use): remove the deleted typed browser-page route
+Hermes Agent	2026-08-28	fix(code-execution): reap idle and cap remote session kernels
+Hermes Agent	2026-08-29	fix(profiles): make_targz writes to a temp file and renames, not the destination directly
+Hermes Agent	2026-08-29	fix(state): close the SessionDB lock gate's blind spot on its own mixin files
+Hermes Agent	2026-08-30	docs: sync stale /background references with the /bg + /btw split
+Hermes Agent	2026-08-30	fix(prompt): sync DEFAULT_SOUL_MD with the #95681 identity rewrite
+Hermes Agent	2026-08-30	fix(tools): restore setup_mcp's never-hand-edit instruction
+Hermes Agent	2026-08-30	fix(tui): render nested todo subtasks via the parent field
+Hermes Agent	2026-09-01	fix(irc): scope server/port/nickname/channel/use_tls reads to the active profile under multiplexing
+Hermes Agent	2026-09-01	fix(mattermost): scope url/reply_mode/require_mention/free_response_channels/allowed_channels to the active profile under multiplexing
+Hermes Agent	2026-09-01	fix(ntfy): scope server/topic/publish_topic reads to the active profile under multiplexing
+Hermes Agent	2026-09-01	fix(photon): scope project_id/node_bin/require_mention/reactions/sidecar config to the active profile under multiplexing
+Hermes Agent	2026-09-01	fix(sms): scope TWILIO_PHONE_NUMBER per profile
+Hermes Agent	2026-09-01	fix(wecom): scope WECOM_BOT_ID reads to the active profile under multiplexing
+Hermes Agent	2026-09-02	fix(a2a): scope multiplex secondary-profile construction, not shared env
+Hermes Agent	2026-09-02	fix(raft): scope RAFT_PROFILE resolution to the active multiplex profile
+Hermes Agent	2026-09-02	fix(state): stop the housekeeping FTS retry from running on a quarantined SessionDB
+Hermes Agent	2026-09-05	fix(gateway): scope the OpenAI-compat Idempotency-Key cache by profile
+Hermes Agent	2026-09-06	fix(gateway): scope resolve_proxy_url()'s platform_env_var read by multiplex profile
+Hermes Agent	2026-09-06	fix(skills-guard): scope the docstring exemption to python_os_environ
+Hermes Agent	2026-09-07	fix(gateway): fold route + authenticated principal into idempotency key
+Hermes Agent	2026-09-09	fix(agent): stop the run-budget wrap-up notice from mutating a persisted tool row
+Hermes Agent	2026-09-09	fix(state): guard vacuum() and optimize_fts() against quarantined SessionDB handles
+Hermes Agent	2026-09-10	fix(state): quarantine a corrupt/replaced handle out of rebuild_fts() too
+Hermes Agent	2026-11-21	feat(plugin-catalog): add utcp-bridge
+Hermes Agent	2026-11-23	plugin-catalog: add offline-zim (search and read local ZIM libraries)
+Hermes Agent	2026-11-23	plugin-catalog: bump utcp-bridge to 0.2.0 (sse and streamable_http tools)
+Hermes Agent	2026-11-25	feat(plugin-catalog): add calibre-library (search calibre e-book libraries, read EPUB and TXT, read-only)
+Hermes Agent	2026-11-25	feat(plugin-catalog): add offline-docsets (search and read local Dash/Zeal docsets, no network)
+Hermes Agent	2026-11-28	feat(plugin-catalog): add offline-mail (search and read local mbox and Maildir archives, read-only)
+Hermes Agent	2026-11-28	feat(plugin-catalog): add org-files (search Org mode files and see their agenda, read-only)
+Hermes Agent	2026-12-01	feat(plugin-catalog): add offline-dict (look words up in local dictd and StarDict dictionaries, no network)
+Hermes Agent	2026-12-01	feat(plugin-catalog): add offline-info (search and read the GNU Info manuals on this machine, no network)
+Hermes Agent	2026-12-05	feat(plugin-catalog): add gnucash-books (read GnuCash books offline and read-only, with GnuCash's balances)
+Hermes Agent	2026-12-07	feat(plugin-catalog): add cooklang-recipes (Cooklang recipes and meal plans, offline and read-only)
+Hermes Agent	2026-12-07	feat(plugin-catalog): add ereader-highlights (Kindle and KOReader highlights, notes and bookmarks, offline and read-only)
+Hermes Agent	2026-12-07	feat(plugin-catalog): add gtfs-timetables (public transport timetables from GTFS feeds, offline and read-only)
+Hermes Agent	2026-12-22	plugin-catalog: adif-logbook (#173381)
+Hermes Agent	2026-12-22	plugin-catalog: gedcom-family-tree (#173377)
+Hermes Agent	2026-12-22	plugin-catalog: offline-vim-help (#164638)
+Hermes Agent	2026-12-22	plugin-catalog: po-translations (#173372)
+Miden	2026-10-29	fix(adapter): export the WalletContext that WalletProvider fills
+Miden	2026-10-29	fix(web-client): report every failed keystore callback and make its timeout configurable
+Miden	2026-10-31	fix(web-client): run Node tests on the shipped napi wrapper, return undefined for unset faucet metadata
+Miden	2026-11-01	docs(react-sdk): fix the useMultiSend example and drop the removed useInternalTransfer
+Miden	2026-11-09	fix(processor): return an error for an invalid replayed Merkle path
+Miden	2026-11-14	feat: make mainnet a network the SDK and its packages can name
+Miden	2026-11-16	fix(web-client): wait for the batch's transactions in waitForConfirmation
+Miden	2026-11-21	fix(web-client): accept the package AuthScheme in AuthGuardedMultisigConfig and createAuthComponentFromCommitment
+Miden	2026-12-01	fix(react): keep reset state when a busy-guarded mutation completes later
+Miden	2026-12-01	fix(web): borrow the file in importAccountFile and importNoteFile
+Miden	2026-12-02	fix(idxdb-store): filter sent notes by script root
+Miden	2026-12-02	fix(idxdb-store): return consumed notes in on-chain execution order
+Miden	2026-12-02	fix(para): reject a signing request that awaits review with TransactionReviewRequired
+Miden	2026-12-02	fix(react): publish only the latest call in useCreateWallet, useCreateFaucet and useImportAccount
+Miden	2026-12-02	fix(web): read undefined for absent optional values on Node.js
+Miden	2026-12-02	fix(web): replace the debug-mode help on failed transaction programs
+Miden	2026-12-02	fix(web): return null from keystore.get for a commitment with no key
+Miden	2026-12-03	docs(react): match the README and AGENTS.md examples to the declared types
+Miden	2026-12-03	docs(web): call mint, consume and the transaction pipeline as declared
+Miden	2026-12-03	fix(react): keep usePreview and useChainAnchor state cleared after reset
+Miden	2026-12-03	fix(react): key usePswapLineage and usePswapLineagesFor state by their argument
+Miden	2026-12-03	fix(react): key useTransactionHistory ids by their hex
+Miden	2026-12-03	fix(react): publish only the latest call in useResendPrivateNotes
+Miden	2026-12-03	fix(web): return null from keystore.get on Node.js for a commitment with no key
+Miden	2026-12-03	fix(web): return null from keystore.getAccountId for a commitment with no account
+Miden	2026-12-04	docs: call the README Quick Start APIs as declared
+Miden	2026-12-04	feat(web): add Endpoint.mainnet()
+Miden	2026-12-04	fix(desktop): give the dApp provider requestGuardianInfo and the createAccount refusal
+Miden	2026-12-04	fix(extension): show the Options page heading and check getMessage keys against en.json
+Miden	2026-12-04	fix(react): stop freeing the caller's AccountId in waitForConsumableNotes
+Miden	2026-12-04	fix(web): borrow the Account in BasicFungibleFaucetComponent.fromAccount
+Miden	2026-12-04	fix(web): borrow the NetworkId in toBech32 and the Address in sendPrivateOutputNote
+Miden	2026-12-04	fix(web): borrow the Word in toPreparedSignature and hasProcedure
+Miden	2026-12-04	fix(web): stop freeing the caller's StorageSlots in compile.component
+Miden	2026-12-22	fix(i18n): accept a comma decimal separator in the slippage and alert threshold fields
+Miden	2026-12-22	fix(i18n): add the missing Android notification channel keys and check resolveNotificationCopy keys
+Miden	2026-12-22	fix(mobile): turn keyboard text assist off on shown password fields
+Miden	2026-12-22	fix(usdcx): read the withdrawal mapping through native HTTP on Android
+Miden	2026-12-22	fix(web): add the snake_case SlotAndKeys methods on Node.js
+Fhenix	2026-10-14	docs(react): update the README encryption examples to the current API
+Fhenix	2026-10-14	fix(mock-contracts): match the TaskManager's decrypt result batch functions
+Fhenix	2026-10-14	fix(mock-contracts): reject an inverted security zone range like the TaskManager
+Fhenix	2026-10-14	fix(react): keep the enabled gate when queryOptions.enabled is set
+Fhenix	2026-10-14	fix(sdk): count ACP expiration from the latest block, as the ACL does
+Fhenix	2026-10-16	docs: describe the submit 404 retry as the SDK runs it
+Fhenix	2026-10-16	fix(hardhat): make cofhe.mocks.deployMocks() fall back to the cofhe config
+Fhenix	2026-10-16	fix(hardhat-3-plugin): build the mock contracts with the project
+Fhenix	2026-10-16	fix(mock-contracts): emit the TaskManager's events from MockTaskManager
+Fhenix	2026-10-16	fix(sdk): fail mock decrypts with the threshold network's error codes
+OpenSea	2026-10-29	fix: keep a contract wallet's 65 byte signature instead of compacting it
+OpenSea	2026-10-29	fix: recognize a single token ERC721 approval, not only approval for all
+OpenSea	2026-10-29	fix: reject a zero unitsToFill instead of filling the whole order
+OpenSea	2026-10-31	fix: reject a bulk order signature Seaport cannot read as one
+OpenSea	2026-11-09	fix: catch orders cancelled by bulkCancelOrders before building a fill
+OpenSea	2026-11-09	fix: reject a partial unitsToFill on an order that does not allow partial fills
+OpenSea	2026-12-04	fix: check an offerer's balance across all of their conduits in a batch
+OpenSea	2026-12-04	fix: check the fulfiller's batch total for every token, once per entry Seaport fills
+OpenSea	2026-12-08	fix: refuse a restricted order with no zone instead of signing one nobody can fill
+OpenSea	2026-12-08	fix: reject an order JSON address viem cannot encode, not only a malformed one
+Nado	2026-10-30	fix(engine-client): include trading_status in symbols query results
+Nado	2026-10-30	fix(shared): sign liquidate_subaccount with the Nado LiquidateSubaccount struct
+Nado	2026-11-12	docs: update README and STYLEGUIDE examples to the current API
+Nado	2026-11-12	fix(indexer-client): include premium_x18 in funding rate results
+Nado	2026-11-12	fix(indexer-client): keep spread and finalization liquidations when filtering by product
+Nado	2026-11-12	fix(indexer-client): type slow mode txs as the execute_slow_mode string
+Nado	2026-11-12	fix(shared): print shared references in toPrintableObject instead of marking them circular
+Nado	2026-11-14	fix(indexer-client): do not split a settlement tx across pagination pages
