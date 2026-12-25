@@ -9,7 +9,7 @@
 ## Projects
 
 <p align="center">
-<a href="https://github.com/nftpoetrist/pikamd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pikamd-dark.svg"><img src="assets/pikamd-light.svg" alt="PikaMd: a public library of Markdown guidelines that any AI agent can read over MCP" width="50%"></picture></a><a href="https://github.com/nftpoetrist/quoridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quoridge-dark.svg"><img src="assets/quoridge-light.svg" alt="Quoridge: a test bridge for Sepolia and QMS Testnet. Each transfer needs two kinds of signatures, ECDSA and ML-DSA-44" width="50%"></picture></a>
+<a href="https://github.com/nftpoetrist/pikamd"><img src="assets/pikamd.svg" alt="PikaMd: a public library of Markdown guidelines that any AI agent can read over MCP" width="50%"></a><a href="https://github.com/nftpoetrist/quoridge"><img src="assets/quoridge.svg" alt="Quoridge: a test bridge for Sepolia and QMS Testnet. Each transfer needs two kinds of signatures, ECDSA and ML-DSA-44" width="50%"></a>
 </p>
 
 ## Hi, I'm nftpoetrist

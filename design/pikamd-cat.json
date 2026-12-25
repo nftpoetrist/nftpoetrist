@@ -1,0 +1,116 @@
+{
+ "rows": [
+  "................................",
+  ".....OO..................OO.....",
+  "....OLLO................OBBO....",
+  "....OLLLOO............OOBBBO....",
+  "...OBBPBBBO..........OMMMPMMO...",
+  "...OBBPPBBBO........OMMMPPMMO...",
+  "...OBPPPPPBBOOOOOOOOMMPPPPPMO...",
+  "...OBPPPppLLLLLLLLLLLLppPPPMO...",
+  "...OBpppLLLLLLLMMLLLLLBBpppMO...",
+  "..OBBBLLLLLBMBBMMBBMBBBBBBMMMO..",
+  "..OBBLLLLBBBMBBBBBBMBBBBBBBMDO..",
+  "...OLLLLBBBBBBBBBBBBBBBBMMMMO...",
+  "...OLLLBBBBBBBBBBBBBBBBBMMSSO...",
+  "...OLLLBBBEKBBBBBBBBEKBBBMMSO...",
+  "...OLMMBBBKKBBBBBBBBKKBBBSSSO...",
+  "ww.OLLLBBBKKBBBBBBBBKKBBBMMSO.ww",
+  "..wwLMMBBBBBBBPPPPBBBBBBMSSDww..",
+  "....OBBBBBBBCCCppCCCBBBMMSSO....",
+  "wwwwOBBBBBBBCCDCCDCCBBMMMDDOwwww",
+  "...w.OOBMMMMCCCDDCCCMMMSDOO.w...",
+  "www...OSMMSMMMCCCCMMMSSSO..OOwww",
+  ".....OLLSSOOOOOOOOOOOSSSMOOLLO..",
+  ".....OLLLBOXXXXXXXXXfOMMSO.OLSO.",
+  ".....OLLOOOXlllllXXXxOOOSO.OMMO.",
+  ".....OLOCCCOXXXXXXXXOCCCOO.OLSO.",
+  ".....OLOCCCOlllllllXOCCCOO.OLSO.",
+  ".....OBOxCCOXXXXXXXXOCCxOOOLMMO.",
+  "......OBOOOXllllllXXxOOOOOLBSO..",
+  ".......OBBOxxxxxxxxxxODDSSSSO...",
+  "........OMOOOOOOOOOOOOOOOOOO....",
+  ".........OSSSSMMMDDDDO..........",
+  "..........OOOOSSDOOOO..........."
+ ],
+ "palette": {
+  "O": "#1A0800",
+  "D": "#7A4200",
+  "S": "#C47A00",
+  "M": "#E08A00",
+  "B": "#F0A500",
+  "L": "#FFD740",
+  "C": "#FFE8B0",
+  "P": "#F2A08A",
+  "p": "#C9705E",
+  "K": "#1A0800",
+  "E": "#FFFFFF",
+  "w": "#FFE9C2",
+  "X": "#FFF8E7",
+  "x": "#E9D9B4",
+  "l": "#B08A4A",
+  "f": "#D8C49A"
+ },
+ "lids": [
+  {
+   "x": 10,
+   "y": 13,
+   "c": "B"
+  },
+  {
+   "x": 11,
+   "y": 13,
+   "c": "B"
+  },
+  {
+   "x": 10,
+   "y": 14,
+   "c": "B"
+  },
+  {
+   "x": 11,
+   "y": 14,
+   "c": "B"
+  },
+  {
+   "x": 10,
+   "y": 15,
+   "c": "K"
+  },
+  {
+   "x": 11,
+   "y": 15,
+   "c": "K"
+  },
+  {
+   "x": 20,
+   "y": 13,
+   "c": "B"
+  },
+  {
+   "x": 21,
+   "y": 13,
+   "c": "B"
+  },
+  {
+   "x": 20,
+   "y": 14,
+   "c": "B"
+  },
+  {
+   "x": 21,
+   "y": 14,
+   "c": "B"
+  },
+  {
+   "x": 20,
+   "y": 15,
+   "c": "K"
+  },
+  {
+   "x": 21,
+   "y": 15,
+   "c": "K"
+  }
+ ]
+}
